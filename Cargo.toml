@@ -1,6 +1,10 @@
 [package]
-name = "rust-esp"
+name = "esp32-from-scratch"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+# Command line argument parser
+clap = { version = "4.5.47", features = ["derive"] }
+# Library for working with serial ports
+serialport = "4.7.3"
